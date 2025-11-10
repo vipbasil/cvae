@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "underwater biome surface",
+  "color": "cyan water and coral",
+  "micro": "bubble texture",
+  "topo": "wave interference",
+  "finish": "water glossy",
+  "prompt": "seamless pbr texture, large pattern, underwater biome surface, cyan water and coral, bubble texture, wave interference, water glossy, game texture, no humans, no text, detailed surface"
+}

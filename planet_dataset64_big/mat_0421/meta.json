@@ -1,0 +1,9 @@
+{
+  "biome": "artic",
+  "context": "arctic biome surface",
+  "color": "snow white and grey",
+  "micro": "coarse snow grains",
+  "topo": "frost bands",
+  "finish": "frosty",
+  "prompt": "seamless pbr texture, large pattern, arctic biome surface, snow white and grey, coarse snow grains, frost bands, frosty, game texture, no humans, no text, detailed surface"
+}

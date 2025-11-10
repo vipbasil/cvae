@@ -1,0 +1,9 @@
+{
+  "biome": "desert",
+  "context": "arid desert biome surface",
+  "color": "sand beige and ochre",
+  "micro": "wind-smoothed sediment",
+  "topo": "dried mud cracks",
+  "finish": "compacted sand",
+  "prompt": "seamless pbr texture, large pattern, arid desert biome surface, sand beige and ochre, wind-smoothed sediment, dried mud cracks, compacted sand, game texture, no humans, no text, detailed surface"
+}

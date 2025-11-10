@@ -1,0 +1,9 @@
+{
+  "biome": "toxic",
+  "context": "toxic biome surface",
+  "color": "neon green toxic",
+  "micro": "wet membrane surface",
+  "topo": "bubble cells",
+  "finish": "wet slimy",
+  "prompt": "seamless pbr texture, large pattern, toxic biome surface, neon green toxic, wet membrane surface, bubble cells, wet slimy, game texture, no humans, no text, detailed surface"
+}

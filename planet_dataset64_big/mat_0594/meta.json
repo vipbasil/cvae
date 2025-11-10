@@ -1,0 +1,9 @@
+{
+  "biome": "desert",
+  "context": "sandy biome terrain",
+  "color": "dusty brown and tan",
+  "micro": "fine sand grains",
+  "topo": "sediment bands",
+  "finish": "compacted sand",
+  "prompt": "seamless pbr texture, large pattern, sandy biome terrain, dusty brown and tan, fine sand grains, sediment bands, compacted sand, game texture, no humans, no text, detailed surface"
+}

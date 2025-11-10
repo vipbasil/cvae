@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "marine terrain ground",
+  "color": "aqua blue ocean",
+  "micro": "bubble texture",
+  "topo": "concentric rings",
+  "finish": "water glossy",
+  "prompt": "seamless pbr texture, large pattern, marine terrain ground, aqua blue ocean, bubble texture, concentric rings, water glossy, game texture, no humans, no text, detailed surface"
+}

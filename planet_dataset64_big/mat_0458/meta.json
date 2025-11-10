@@ -1,0 +1,9 @@
+{
+  "biome": "crystal",
+  "context": "mineral crystal ground",
+  "color": "cyan violet crystal",
+  "micro": "tessellated crystal plates",
+  "topo": "hex grid",
+  "finish": "iridescent",
+  "prompt": "seamless pbr texture, large pattern, mineral crystal ground, cyan violet crystal, tessellated crystal plates, hex grid, iridescent, game texture, no humans, no text, detailed surface"
+}

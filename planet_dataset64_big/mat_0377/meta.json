@@ -1,0 +1,9 @@
+{
+  "biome": "frozen",
+  "context": "frozen biome landscape",
+  "color": "pale cyan arctic",
+  "micro": "compacted ice grains",
+  "topo": "ice cracks",
+  "finish": "snow diffuse",
+  "prompt": "seamless pbr texture, large pattern, frozen biome landscape, pale cyan arctic, compacted ice grains, ice cracks, snow diffuse, game texture, no humans, no text, detailed surface"
+}

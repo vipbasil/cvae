@@ -1,0 +1,9 @@
+{
+  "biome": "volcanic",
+  "context": "molten biome surface",
+  "color": "lava orange and black",
+  "micro": "rough granular slag",
+  "topo": "polygon fracture",
+  "finish": "obsidian glossy",
+  "prompt": "seamless pbr texture, large pattern, molten biome surface, lava orange and black, rough granular slag, polygon fracture, obsidian glossy, game texture, no humans, no text, detailed surface"
+}

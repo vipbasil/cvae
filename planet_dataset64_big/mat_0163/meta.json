@@ -1,0 +1,9 @@
+{
+  "biome": "crystal",
+  "context": "gem biome terrain",
+  "color": "cyan violet crystal",
+  "micro": "tessellated crystal plates",
+  "topo": "hex grid",
+  "finish": "clear glossy",
+  "prompt": "seamless pbr texture, large pattern, gem biome terrain, cyan violet crystal, tessellated crystal plates, hex grid, clear glossy, game texture, no humans, no text, detailed surface"
+}

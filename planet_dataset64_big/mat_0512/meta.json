@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "aquatic biome floor",
+  "color": "cyan water and coral",
+  "micro": "smooth wet film",
+  "topo": "water ripples",
+  "finish": "wet reflective",
+  "prompt": "seamless pbr texture, large pattern, aquatic biome floor, cyan water and coral, smooth wet film, water ripples, wet reflective, game texture, no humans, no text, detailed surface"
+}

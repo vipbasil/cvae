@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "aquatic biome floor",
+  "color": "aqua blue ocean",
+  "micro": "bubble texture",
+  "topo": "concentric rings",
+  "finish": "smooth liquid",
+  "prompt": "seamless pbr texture, large pattern, aquatic biome floor, aqua blue ocean, bubble texture, concentric rings, smooth liquid, game texture, no humans, no text, detailed surface"
+}

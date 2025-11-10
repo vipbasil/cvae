@@ -1,0 +1,9 @@
+{
+  "biome": "lush",
+  "context": "overgrown biome ground",
+  "color": "bright plant colors",
+  "micro": "leaf cell texture",
+  "topo": "overlapping leaves",
+  "finish": "moist diffuse",
+  "prompt": "seamless pbr texture, large pattern, overgrown biome ground, bright plant colors, leaf cell texture, overlapping leaves, moist diffuse, game texture, no humans, no text, detailed surface"
+}

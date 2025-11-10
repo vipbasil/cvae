@@ -1,0 +1,9 @@
+{
+  "biome": "volcanic",
+  "context": "volcanic biome terrain",
+  "color": "ash grey and ember",
+  "micro": "rough granular slag",
+  "topo": "radial fissures",
+  "finish": "obsidian glossy",
+  "prompt": "seamless pbr texture, large pattern, volcanic biome terrain, ash grey and ember, rough granular slag, radial fissures, obsidian glossy, game texture, no humans, no text, detailed surface"
+}

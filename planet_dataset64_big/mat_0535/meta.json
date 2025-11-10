@@ -1,0 +1,9 @@
+{
+  "biome": "volcanic",
+  "context": "molten biome surface",
+  "color": "dark basalt red glow",
+  "micro": "porous lava rock",
+  "topo": "polygon fracture",
+  "finish": "obsidian glossy",
+  "prompt": "seamless pbr texture, large pattern, molten biome surface, dark basalt red glow, porous lava rock, polygon fracture, obsidian glossy, game texture, no humans, no text, detailed surface"
+}

@@ -1,0 +1,9 @@
+{
+  "biome": "crystal",
+  "context": "mineral crystal ground",
+  "color": "cyan violet crystal",
+  "micro": "angular crystal facets",
+  "topo": "hex grid",
+  "finish": "clear glossy",
+  "prompt": "seamless pbr texture, large pattern, mineral crystal ground, cyan violet crystal, angular crystal facets, hex grid, clear glossy, game texture, no humans, no text, detailed surface"
+}

@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "aquatic biome floor",
+  "color": "deep sea teal",
+  "micro": "smooth wet film",
+  "topo": "wave interference",
+  "finish": "wet reflective",
+  "prompt": "seamless pbr texture, large pattern, aquatic biome floor, deep sea teal, smooth wet film, wave interference, wet reflective, game texture, no humans, no text, detailed surface"
+}

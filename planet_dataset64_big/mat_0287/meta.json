@@ -1,0 +1,9 @@
+{
+  "biome": "volcanic",
+  "context": "molten biome surface",
+  "color": "dark basalt red glow",
+  "micro": "cracked molten crust",
+  "topo": "radial fissures",
+  "finish": "rough matte rock",
+  "prompt": "seamless pbr texture, large pattern, molten biome surface, dark basalt red glow, cracked molten crust, radial fissures, rough matte rock, game texture, no humans, no text, detailed surface"
+}

@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "aquatic biome floor",
+  "color": "aqua blue ocean",
+  "micro": "rippled gel surface",
+  "topo": "wave interference",
+  "finish": "smooth liquid",
+  "prompt": "seamless pbr texture, large pattern, aquatic biome floor, aqua blue ocean, rippled gel surface, wave interference, smooth liquid, game texture, no humans, no text, detailed surface"
+}

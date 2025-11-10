@@ -1,0 +1,9 @@
+{
+  "biome": "frozen",
+  "context": "icy biome surface",
+  "color": "ice blue and white",
+  "micro": "compacted ice grains",
+  "topo": "ice cracks",
+  "finish": "icy glossy",
+  "prompt": "seamless pbr texture, large pattern, icy biome surface, ice blue and white, compacted ice grains, ice cracks, icy glossy, game texture, no humans, no text, detailed surface"
+}

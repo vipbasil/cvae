@@ -1,0 +1,9 @@
+{
+  "biome": "fungal",
+  "context": "fungal biome surface",
+  "color": "glowing spores colors",
+  "micro": "gill-like ridges",
+  "topo": "clustered pods",
+  "finish": "moist matte",
+  "prompt": "seamless pbr texture, large pattern, fungal biome surface, glowing spores colors, gill-like ridges, clustered pods, moist matte, game texture, no humans, no text, detailed surface"
+}

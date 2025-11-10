@@ -1,0 +1,9 @@
+{
+  "biome": "fungal",
+  "context": "spore biome terrain",
+  "color": "glowing spores colors",
+  "micro": "gill-like ridges",
+  "topo": "radial gills",
+  "finish": "slimy gloss",
+  "prompt": "seamless pbr texture, large pattern, spore biome terrain, glowing spores colors, gill-like ridges, radial gills, slimy gloss, game texture, no humans, no text, detailed surface"
+}

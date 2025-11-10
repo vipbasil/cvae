@@ -1,0 +1,9 @@
+{
+  "biome": "fungal",
+  "context": "spore biome terrain",
+  "color": "brown and pale green",
+  "micro": "porous sponge tissue",
+  "topo": "radial gills",
+  "finish": "moist matte",
+  "prompt": "seamless pbr texture, large pattern, spore biome terrain, brown and pale green, porous sponge tissue, radial gills, moist matte, game texture, no humans, no text, detailed surface"
+}

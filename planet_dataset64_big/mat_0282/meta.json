@@ -1,0 +1,9 @@
+{
+  "biome": "artic",
+  "context": "arctic biome surface",
+  "color": "snow white and grey",
+  "micro": "frozen sediment",
+  "topo": "wind ripples",
+  "finish": "snow matte",
+  "prompt": "seamless pbr texture, large pattern, arctic biome surface, snow white and grey, frozen sediment, wind ripples, snow matte, game texture, no humans, no text, detailed surface"
+}

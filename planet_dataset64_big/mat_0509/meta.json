@@ -1,0 +1,9 @@
+{
+  "biome": "volcanic",
+  "context": "volcanic biome terrain",
+  "color": "dark basalt red glow",
+  "micro": "rough granular slag",
+  "topo": "radial fissures",
+  "finish": "obsidian glossy",
+  "prompt": "seamless pbr texture, large pattern, volcanic biome terrain, dark basalt red glow, rough granular slag, radial fissures, obsidian glossy, game texture, no humans, no text, detailed surface"
+}

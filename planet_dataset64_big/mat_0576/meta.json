@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "marine terrain ground",
+  "color": "aqua blue ocean",
+  "micro": "smooth wet film",
+  "topo": "water ripples",
+  "finish": "water glossy",
+  "prompt": "seamless pbr texture, large pattern, marine terrain ground, aqua blue ocean, smooth wet film, water ripples, water glossy, game texture, no humans, no text, detailed surface"
+}

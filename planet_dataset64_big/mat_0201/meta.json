@@ -1,0 +1,9 @@
+{
+  "biome": "lush",
+  "context": "lush biome surface",
+  "color": "forest green and brown",
+  "micro": "matted roots",
+  "topo": "overlapping leaves",
+  "finish": "moist diffuse",
+  "prompt": "seamless pbr texture, large pattern, lush biome surface, forest green and brown, matted roots, overlapping leaves, moist diffuse, game texture, no humans, no text, detailed surface"
+}

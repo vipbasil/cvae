@@ -1,0 +1,9 @@
+{
+  "biome": "volcanic",
+  "context": "volcanic biome terrain",
+  "color": "lava orange and black",
+  "micro": "cracked molten crust",
+  "topo": "polygon fracture",
+  "finish": "molten semi-gloss",
+  "prompt": "seamless pbr texture, large pattern, volcanic biome terrain, lava orange and black, cracked molten crust, polygon fracture, molten semi-gloss, game texture, no humans, no text, detailed surface"
+}

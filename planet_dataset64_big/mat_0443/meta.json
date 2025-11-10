@@ -1,0 +1,9 @@
+{
+  "biome": "lush",
+  "context": "lush biome surface",
+  "color": "forest green and brown",
+  "micro": "spongy plant tissue",
+  "topo": "leaf veins",
+  "finish": "leaf glossy",
+  "prompt": "seamless pbr texture, large pattern, lush biome surface, forest green and brown, spongy plant tissue, leaf veins, leaf glossy, game texture, no humans, no text, detailed surface"
+}

@@ -1,0 +1,9 @@
+{
+  "biome": "metallic",
+  "context": "forged alloy terrain",
+  "color": "steel silver",
+  "micro": "pitted oxidized metal",
+  "topo": "brushed lines",
+  "finish": "rust matte",
+  "prompt": "seamless pbr texture, large pattern, forged alloy terrain, steel silver, pitted oxidized metal, brushed lines, rust matte, game texture, no humans, no text, detailed surface"
+}

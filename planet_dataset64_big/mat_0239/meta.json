@@ -1,0 +1,9 @@
+{
+  "biome": "frozen",
+  "context": "icy biome surface",
+  "color": "cold blue and grey",
+  "micro": "frost crystal surface",
+  "topo": "horizontal layers",
+  "finish": "icy glossy",
+  "prompt": "seamless pbr texture, large pattern, icy biome surface, cold blue and grey, frost crystal surface, horizontal layers, icy glossy, game texture, no humans, no text, detailed surface"
+}

@@ -1,0 +1,9 @@
+{
+  "biome": "crystal",
+  "context": "gem biome terrain",
+  "color": "purple blue crystal",
+  "micro": "tessellated crystal plates",
+  "topo": "radial crystal pattern",
+  "finish": "shiny reflective",
+  "prompt": "seamless pbr texture, large pattern, gem biome terrain, purple blue crystal, tessellated crystal plates, radial crystal pattern, shiny reflective, game texture, no humans, no text, detailed surface"
+}

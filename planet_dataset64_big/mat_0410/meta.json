@@ -1,0 +1,9 @@
+{
+  "biome": "metallic",
+  "context": "industrial biome surface",
+  "color": "rust orange metal",
+  "micro": "pitted oxidized metal",
+  "topo": "panel seams",
+  "finish": "rust matte",
+  "prompt": "seamless pbr texture, large pattern, industrial biome surface, rust orange metal, pitted oxidized metal, panel seams, rust matte, game texture, no humans, no text, detailed surface"
+}

@@ -1,0 +1,9 @@
+{
+  "biome": "desert",
+  "context": "dry dune ground",
+  "color": "warm terracotta",
+  "micro": "fine sand grains",
+  "topo": "sand ripples",
+  "finish": "compacted sand",
+  "prompt": "seamless pbr texture, large pattern, dry dune ground, warm terracotta, fine sand grains, sand ripples, compacted sand, game texture, no humans, no text, detailed surface"
+}

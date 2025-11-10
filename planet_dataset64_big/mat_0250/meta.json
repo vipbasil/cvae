@@ -1,0 +1,9 @@
+{
+  "biome": "nebular",
+  "context": "gaseous biome terrain",
+  "color": "space purple and gold",
+  "micro": "filament gas",
+  "topo": "vortex cloud",
+  "finish": "soft emission",
+  "prompt": "seamless pbr texture, large pattern, gaseous biome terrain, space purple and gold, filament gas, vortex cloud, soft emission, game texture, no humans, no text, detailed surface"
+}

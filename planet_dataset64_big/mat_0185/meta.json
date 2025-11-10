@@ -1,0 +1,9 @@
+{
+  "biome": "frozen",
+  "context": "frozen biome landscape",
+  "color": "cold blue and grey",
+  "micro": "frost crystal surface",
+  "topo": "ice cracks",
+  "finish": "snow diffuse",
+  "prompt": "seamless pbr texture, large pattern, frozen biome landscape, cold blue and grey, frost crystal surface, ice cracks, snow diffuse, game texture, no humans, no text, detailed surface"
+}

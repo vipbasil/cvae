@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "aquatic biome floor",
+  "color": "aqua blue ocean",
+  "micro": "rippled gel surface",
+  "topo": "concentric rings",
+  "finish": "wet reflective",
+  "prompt": "seamless pbr texture, large pattern, aquatic biome floor, aqua blue ocean, rippled gel surface, concentric rings, wet reflective, game texture, no humans, no text, detailed surface"
+}

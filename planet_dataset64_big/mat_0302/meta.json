@@ -1,0 +1,9 @@
+{
+  "biome": "desert",
+  "context": "sandy biome terrain",
+  "color": "warm terracotta",
+  "micro": "dusty porous soil",
+  "topo": "dried mud cracks",
+  "finish": "compacted sand",
+  "prompt": "seamless pbr texture, large pattern, sandy biome terrain, warm terracotta, dusty porous soil, dried mud cracks, compacted sand, game texture, no humans, no text, detailed surface"
+}

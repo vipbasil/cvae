@@ -1,0 +1,9 @@
+{
+  "biome": "desert",
+  "context": "sandy biome terrain",
+  "color": "warm terracotta",
+  "micro": "wind-smoothed sediment",
+  "topo": "sand ripples",
+  "finish": "dry matte",
+  "prompt": "seamless pbr texture, large pattern, sandy biome terrain, warm terracotta, wind-smoothed sediment, sand ripples, dry matte, game texture, no humans, no text, detailed surface"
+}

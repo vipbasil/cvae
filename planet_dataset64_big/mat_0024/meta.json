@@ -1,0 +1,9 @@
+{
+  "biome": "metallic",
+  "context": "industrial biome surface",
+  "color": "steel silver",
+  "micro": "layered alloy surface",
+  "topo": "panel seams",
+  "finish": "rust matte",
+  "prompt": "seamless pbr texture, large pattern, industrial biome surface, steel silver, layered alloy surface, panel seams, rust matte, game texture, no humans, no text, detailed surface"
+}

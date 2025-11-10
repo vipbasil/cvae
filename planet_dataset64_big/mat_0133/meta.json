@@ -1,0 +1,9 @@
+{
+  "biome": "volcanic",
+  "context": "smoldering lava ground",
+  "color": "dark basalt red glow",
+  "micro": "rough granular slag",
+  "topo": "polygon fracture",
+  "finish": "obsidian glossy",
+  "prompt": "seamless pbr texture, large pattern, smoldering lava ground, dark basalt red glow, rough granular slag, polygon fracture, obsidian glossy, game texture, no humans, no text, detailed surface"
+}

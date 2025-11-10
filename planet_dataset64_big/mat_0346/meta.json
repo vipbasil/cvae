@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "marine terrain ground",
+  "color": "cyan water and coral",
+  "micro": "rippled gel surface",
+  "topo": "concentric rings",
+  "finish": "water glossy",
+  "prompt": "seamless pbr texture, large pattern, marine terrain ground, cyan water and coral, rippled gel surface, concentric rings, water glossy, game texture, no humans, no text, detailed surface"
+}

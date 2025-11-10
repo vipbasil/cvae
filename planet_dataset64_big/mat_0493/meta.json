@@ -1,0 +1,9 @@
+{
+  "biome": "desert",
+  "context": "arid desert biome surface",
+  "color": "dusty brown and tan",
+  "micro": "dusty porous soil",
+  "topo": "sand ripples",
+  "finish": "dusty rough",
+  "prompt": "seamless pbr texture, large pattern, arid desert biome surface, dusty brown and tan, dusty porous soil, sand ripples, dusty rough, game texture, no humans, no text, detailed surface"
+}

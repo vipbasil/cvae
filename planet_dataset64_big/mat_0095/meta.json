@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "aquatic biome floor",
+  "color": "deep sea teal",
+  "micro": "bubble texture",
+  "topo": "concentric rings",
+  "finish": "wet reflective",
+  "prompt": "seamless pbr texture, large pattern, aquatic biome floor, deep sea teal, bubble texture, concentric rings, wet reflective, game texture, no humans, no text, detailed surface"
+}

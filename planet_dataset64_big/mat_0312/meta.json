@@ -1,0 +1,9 @@
+{
+  "biome": "desert",
+  "context": "dry dune ground",
+  "color": "dusty brown and tan",
+  "micro": "dusty porous soil",
+  "topo": "sediment bands",
+  "finish": "compacted sand",
+  "prompt": "seamless pbr texture, large pattern, dry dune ground, dusty brown and tan, dusty porous soil, sediment bands, compacted sand, game texture, no humans, no text, detailed surface"
+}

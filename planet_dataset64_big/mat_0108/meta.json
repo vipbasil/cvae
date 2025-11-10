@@ -1,0 +1,9 @@
+{
+  "biome": "lush",
+  "context": "lush biome surface",
+  "color": "fresh leaf green",
+  "micro": "leaf cell texture",
+  "topo": "branching roots",
+  "finish": "moist diffuse",
+  "prompt": "seamless pbr texture, large pattern, lush biome surface, fresh leaf green, leaf cell texture, branching roots, moist diffuse, game texture, no humans, no text, detailed surface"
+}

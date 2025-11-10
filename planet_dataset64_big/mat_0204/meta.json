@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "aquatic biome floor",
+  "color": "deep sea teal",
+  "micro": "rippled gel surface",
+  "topo": "water ripples",
+  "finish": "smooth liquid",
+  "prompt": "seamless pbr texture, large pattern, aquatic biome floor, deep sea teal, rippled gel surface, water ripples, smooth liquid, game texture, no humans, no text, detailed surface"
+}

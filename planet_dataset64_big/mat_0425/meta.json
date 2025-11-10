@@ -1,0 +1,9 @@
+{
+  "biome": "volcanic",
+  "context": "volcanic biome terrain",
+  "color": "dark basalt red glow",
+  "micro": "cracked molten crust",
+  "topo": "basalt cracks",
+  "finish": "rough matte rock",
+  "prompt": "seamless pbr texture, large pattern, volcanic biome terrain, dark basalt red glow, cracked molten crust, basalt cracks, rough matte rock, game texture, no humans, no text, detailed surface"
+}

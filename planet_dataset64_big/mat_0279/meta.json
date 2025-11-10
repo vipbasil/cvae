@@ -1,0 +1,9 @@
+{
+  "biome": "volcanic",
+  "context": "smoldering lava ground",
+  "color": "lava orange and black",
+  "micro": "cracked molten crust",
+  "topo": "basalt cracks",
+  "finish": "obsidian glossy",
+  "prompt": "seamless pbr texture, large pattern, smoldering lava ground, lava orange and black, cracked molten crust, basalt cracks, obsidian glossy, game texture, no humans, no text, detailed surface"
+}

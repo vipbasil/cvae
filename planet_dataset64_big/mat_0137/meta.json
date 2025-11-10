@@ -1,0 +1,9 @@
+{
+  "biome": "desert",
+  "context": "arid desert biome surface",
+  "color": "warm terracotta",
+  "micro": "wind-smoothed sediment",
+  "topo": "dried mud cracks",
+  "finish": "dry matte",
+  "prompt": "seamless pbr texture, large pattern, arid desert biome surface, warm terracotta, wind-smoothed sediment, dried mud cracks, dry matte, game texture, no humans, no text, detailed surface"
+}

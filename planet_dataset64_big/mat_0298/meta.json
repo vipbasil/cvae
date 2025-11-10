@@ -1,0 +1,9 @@
+{
+  "biome": "crystal",
+  "context": "gem biome terrain",
+  "color": "purple blue crystal",
+  "micro": "shattered glassy surface",
+  "topo": "radial crystal pattern",
+  "finish": "iridescent",
+  "prompt": "seamless pbr texture, large pattern, gem biome terrain, purple blue crystal, shattered glassy surface, radial crystal pattern, iridescent, game texture, no humans, no text, detailed surface"
+}

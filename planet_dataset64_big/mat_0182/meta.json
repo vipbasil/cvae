@@ -1,0 +1,9 @@
+{
+  "biome": "desert",
+  "context": "sandy biome terrain",
+  "color": "warm terracotta",
+  "micro": "wind-smoothed sediment",
+  "topo": "sediment bands",
+  "finish": "compacted sand",
+  "prompt": "seamless pbr texture, large pattern, sandy biome terrain, warm terracotta, wind-smoothed sediment, sediment bands, compacted sand, game texture, no humans, no text, detailed surface"
+}

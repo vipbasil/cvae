@@ -1,0 +1,9 @@
+{
+  "biome": "toxic",
+  "context": "acidic swamp terrain",
+  "color": "neon green toxic",
+  "micro": "slimy gel bubbles",
+  "topo": "bubble cells",
+  "finish": "gel glossy",
+  "prompt": "seamless pbr texture, large pattern, acidic swamp terrain, neon green toxic, slimy gel bubbles, bubble cells, gel glossy, game texture, no humans, no text, detailed surface"
+}

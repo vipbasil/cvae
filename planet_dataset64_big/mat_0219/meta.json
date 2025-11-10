@@ -1,0 +1,9 @@
+{
+  "biome": "desert",
+  "context": "dry dune ground",
+  "color": "dusty brown and tan",
+  "micro": "wind-smoothed sediment",
+  "topo": "sand ripples",
+  "finish": "compacted sand",
+  "prompt": "seamless pbr texture, large pattern, dry dune ground, dusty brown and tan, wind-smoothed sediment, sand ripples, compacted sand, game texture, no humans, no text, detailed surface"
+}

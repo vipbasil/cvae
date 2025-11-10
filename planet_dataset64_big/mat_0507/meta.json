@@ -1,0 +1,9 @@
+{
+  "biome": "crystal",
+  "context": "gem biome terrain",
+  "color": "cyan violet crystal",
+  "micro": "shattered glassy surface",
+  "topo": "faceted tiling",
+  "finish": "iridescent",
+  "prompt": "seamless pbr texture, large pattern, gem biome terrain, cyan violet crystal, shattered glassy surface, faceted tiling, iridescent, game texture, no humans, no text, detailed surface"
+}

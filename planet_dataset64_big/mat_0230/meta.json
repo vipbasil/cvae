@@ -1,0 +1,9 @@
+{
+  "biome": "metallic",
+  "context": "metallic biome ground",
+  "color": "rust orange metal",
+  "micro": "layered alloy surface",
+  "topo": "hex plating",
+  "finish": "rust matte",
+  "prompt": "seamless pbr texture, large pattern, metallic biome ground, rust orange metal, layered alloy surface, hex plating, rust matte, game texture, no humans, no text, detailed surface"
+}

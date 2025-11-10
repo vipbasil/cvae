@@ -1,0 +1,9 @@
+{
+  "biome": "artic",
+  "context": "polar biome ground",
+  "color": "pale ice blue",
+  "micro": "frosted ice film",
+  "topo": "ice polygon cracks",
+  "finish": "snow matte",
+  "prompt": "seamless pbr texture, large pattern, polar biome ground, pale ice blue, frosted ice film, ice polygon cracks, snow matte, game texture, no humans, no text, detailed surface"
+}

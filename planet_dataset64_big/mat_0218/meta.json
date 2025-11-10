@@ -1,0 +1,9 @@
+{
+  "biome": "artic",
+  "context": "frozen tundra terrain",
+  "color": "snow white and grey",
+  "micro": "frosted ice film",
+  "topo": "frost bands",
+  "finish": "ice semi-gloss",
+  "prompt": "seamless pbr texture, large pattern, frozen tundra terrain, snow white and grey, frosted ice film, frost bands, ice semi-gloss, game texture, no humans, no text, detailed surface"
+}

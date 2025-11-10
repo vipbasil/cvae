@@ -1,0 +1,9 @@
+{
+  "biome": "crystal",
+  "context": "mineral crystal ground",
+  "color": "purple blue crystal",
+  "micro": "shattered glassy surface",
+  "topo": "hex grid",
+  "finish": "shiny reflective",
+  "prompt": "seamless pbr texture, large pattern, mineral crystal ground, purple blue crystal, shattered glassy surface, hex grid, shiny reflective, game texture, no humans, no text, detailed surface"
+}

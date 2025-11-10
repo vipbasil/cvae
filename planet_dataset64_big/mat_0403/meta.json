@@ -1,0 +1,9 @@
+{
+  "biome": "desert",
+  "context": "arid desert biome surface",
+  "color": "warm terracotta",
+  "micro": "fine sand grains",
+  "topo": "sand ripples",
+  "finish": "dusty rough",
+  "prompt": "seamless pbr texture, large pattern, arid desert biome surface, warm terracotta, fine sand grains, sand ripples, dusty rough, game texture, no humans, no text, detailed surface"
+}

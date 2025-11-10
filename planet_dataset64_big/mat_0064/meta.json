@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "marine terrain ground",
+  "color": "deep sea teal",
+  "micro": "rippled gel surface",
+  "topo": "concentric rings",
+  "finish": "wet reflective",
+  "prompt": "seamless pbr texture, large pattern, marine terrain ground, deep sea teal, rippled gel surface, concentric rings, wet reflective, game texture, no humans, no text, detailed surface"
+}

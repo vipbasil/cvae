@@ -1,0 +1,9 @@
+{
+  "biome": "crystal",
+  "context": "crystalline biome surface",
+  "color": "opal pastel crystal",
+  "micro": "tessellated crystal plates",
+  "topo": "hex grid",
+  "finish": "iridescent",
+  "prompt": "seamless pbr texture, large pattern, crystalline biome surface, opal pastel crystal, tessellated crystal plates, hex grid, iridescent, game texture, no humans, no text, detailed surface"
+}

@@ -1,0 +1,9 @@
+{
+  "biome": "toxic",
+  "context": "radioactive biome ground",
+  "color": "neon green toxic",
+  "micro": "foamy cells",
+  "topo": "fluid streaks",
+  "finish": "oily reflective",
+  "prompt": "seamless pbr texture, large pattern, radioactive biome ground, neon green toxic, foamy cells, fluid streaks, oily reflective, game texture, no humans, no text, detailed surface"
+}

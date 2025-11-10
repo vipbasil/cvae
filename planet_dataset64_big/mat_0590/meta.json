@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "marine terrain ground",
+  "color": "deep sea teal",
+  "micro": "bubble texture",
+  "topo": "wave interference",
+  "finish": "smooth liquid",
+  "prompt": "seamless pbr texture, large pattern, marine terrain ground, deep sea teal, bubble texture, wave interference, smooth liquid, game texture, no humans, no text, detailed surface"
+}

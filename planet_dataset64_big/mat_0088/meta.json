@@ -1,0 +1,9 @@
+{
+  "biome": "lush",
+  "context": "lush biome surface",
+  "color": "fresh leaf green",
+  "micro": "leaf cell texture",
+  "topo": "overlapping leaves",
+  "finish": "leaf glossy",
+  "prompt": "seamless pbr texture, large pattern, lush biome surface, fresh leaf green, leaf cell texture, overlapping leaves, leaf glossy, game texture, no humans, no text, detailed surface"
+}

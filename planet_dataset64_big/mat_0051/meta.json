@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "aquatic biome floor",
+  "color": "aqua blue ocean",
+  "micro": "smooth wet film",
+  "topo": "wave interference",
+  "finish": "water glossy",
+  "prompt": "seamless pbr texture, large pattern, aquatic biome floor, aqua blue ocean, smooth wet film, wave interference, water glossy, game texture, no humans, no text, detailed surface"
+}

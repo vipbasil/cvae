@@ -1,0 +1,9 @@
+{
+  "biome": "aquatic",
+  "context": "underwater biome surface",
+  "color": "aqua blue ocean",
+  "micro": "bubble texture",
+  "topo": "water ripples",
+  "finish": "water glossy",
+  "prompt": "seamless pbr texture, large pattern, underwater biome surface, aqua blue ocean, bubble texture, water ripples, water glossy, game texture, no humans, no text, detailed surface"
+}

@@ -1,0 +1,9 @@
+{
+  "biome": "synthetic",
+  "context": "artificial biome terrain",
+  "color": "black with green lights",
+  "micro": "polymer lattice",
+  "topo": "tech hex grid",
+  "finish": "anodized",
+  "prompt": "seamless pbr texture, large pattern, artificial biome terrain, black with green lights, polymer lattice, tech hex grid, anodized, game texture, no humans, no text, detailed surface"
+}

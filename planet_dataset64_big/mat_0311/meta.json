@@ -1,0 +1,9 @@
+{
+  "biome": "nebular",
+  "context": "gaseous biome terrain",
+  "color": "magenta and cyan nebula",
+  "micro": "filament gas",
+  "topo": "swirling filaments",
+  "finish": "glowing glossy",
+  "prompt": "seamless pbr texture, large pattern, gaseous biome terrain, magenta and cyan nebula, filament gas, swirling filaments, glowing glossy, game texture, no humans, no text, detailed surface"
+}

@@ -1,0 +1,9 @@
+{
+  "biome": "desert",
+  "context": "dry dune ground",
+  "color": "warm terracotta",
+  "micro": "fine sand grains",
+  "topo": "dried mud cracks",
+  "finish": "dusty rough",
+  "prompt": "seamless pbr texture, large pattern, dry dune ground, warm terracotta, fine sand grains, dried mud cracks, dusty rough, game texture, no humans, no text, detailed surface"
+}

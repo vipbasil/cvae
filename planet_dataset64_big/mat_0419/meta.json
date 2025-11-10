@@ -1,0 +1,9 @@
+{
+  "biome": "desert",
+  "context": "arid desert biome surface",
+  "color": "sand beige and ochre",
+  "micro": "fine sand grains",
+  "topo": "sand ripples",
+  "finish": "dry matte",
+  "prompt": "seamless pbr texture, large pattern, arid desert biome surface, sand beige and ochre, fine sand grains, sand ripples, dry matte, game texture, no humans, no text, detailed surface"
+}
